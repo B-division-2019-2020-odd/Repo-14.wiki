@@ -7,7 +7,7 @@ ENGINEERING EXPLORATION
   A Grocery store is facing a shortage of human labour & wishes to install a vending machine to store ,measure & dispense consumables like popcorn; which should be built under Rs 3500 & its size should be minimum of 3.5 feet in height , & easily usable ; the machine should be completely automatic & should sense the money (like coins) & it should produce the bill recipt & display the action that to be performed.
  
 # SOURCE OF INFORMATION
-   * ENCYCLOPEDIA-[Popcorn Vending Machine](http://quecompartir.com/wp-content/uploads/2018/12/antique-popcorn-vending-machine-for-sale-nostalgia-electrics-maker-instructions-vintage-hot-air-m.jpg)
+   * ENCYCLOPEDIA-![Popcorn Vending Machine](https://5.imimg.com/data5/RU/TG/MY-23771707/gas-popcorn-machine-500x500.jpg)
    * BOOKS.
 # EXISTING SOLUTIONS TO GIVEN PROBLEM
   * SURFING INTERNET & WATCHING PROJECT RELATED VIDEOS.
@@ -32,9 +32,9 @@ ENGINEERING EXPLORATION
 # THE FOLLOWING COMPONENTS & SUB-COMPONENTS REQUIRED FOR OUR PROJECT:
   1. DC-DC LM2596 BUCK CONVERTER
      * PRINCIPLE: it is a stepdown converter which stepdowns the voltage.
-       ![image link](https://www.mpja.com/images/30148-large.jpg)
+       ![image link](https://www.mpja.com/images/30148-large.jpg) 
   2. 16*2 LCD: 
-     ![image link](https://5.imimg.com/data5/VG/FY/MY-43948449/16-x-2-lcd-display-500x500.jpg)
+      ![image link](https://5.imimg.com/data5/VG/FY/MY-43948449/16-x-2-lcd-display-500x500.jpg)
   3. 360 degree continuous rotation servo motor 
      *  Principle of working :
       Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled 
@@ -53,7 +53,7 @@ ENGINEERING EXPLORATION
       sensor.[image link](https://www.g9toengineering.com/AllSaints/infraredproximity.htm)
 * ![IMAGE](https://www.electronicscomp.com/image/cache/catalog/ir-sensor-module-india-228x228.jpg)
   7. buttons
-*![image link](https://upload.wikimedia.org/wikipedia/commons/a/af/Arcade_video_game_buttons.jpg)
+*![image link](https://upload.wikimedia.org/wikipedia/commons/a/af/Arcade_video_game_buttons.jpg) 
   8. Micro Limit switch  
     * Micro limit switches are much smaller in size than an ordinary limit switch. This permits them to be used in small 
       spaces that would not be accessible to the larger device. The actuating lever of micro limit switch requires only a 
