@@ -7,7 +7,8 @@ ENGINEERING EXPLORATION
   A Grocery store is facing a shortage of human labour & wishes to install a vending machine to store ,measure & dispense consumables like popcorn; which should be built under Rs 3500 & its size should be minimum of 3.5 feet in height , & easily usable ; the machine should be completely automatic & should sense the money (like coins) & it should produce the bill recipt & display the action that to be performed.
  
 # SOURCE OF INFORMATION
-   * ENCYCLOPEDIA-
+   * ENCYCLOPEDIA- Popcorn Vending Machine
+
 ![Popcorn Vending Machine](https://5.imimg.com/data5/RU/TG/MY-23771707/gas-popcorn-machine-500x500.jpg)
 
    * BOOKS.
