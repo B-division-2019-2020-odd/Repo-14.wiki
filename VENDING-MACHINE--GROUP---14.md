@@ -55,14 +55,20 @@ ENGINEERING EXPLORATION
       infrared light. This light propagates through the air and once it hits an object it is reflected back towards the 
       sensor.[image link](https://www.g9toengineering.com/AllSaints/infraredproximity.htm)
 * ![IMAGE](https://www.electronicscomp.com/image/cache/catalog/ir-sensor-module-india-228x228.jpg)
-  7. buttons
+
+ 7. buttons
+
 *![image link](https://upload.wikimedia.org/wikipedia/commons/a/af/Arcade_video_game_buttons.jpg) 
 
-  8. Micro Limit switch  
+ 8. Micro Limit switch 
+ 
     * Micro limit switches are much smaller in size than an ordinary limit switch. This permits them to be used in small 
       spaces that would not be accessible to the larger device. The actuating lever of micro limit switch requires only a 
       small amount of movement to cause the contacts to change position.[image link](https://www.yourelectricalguide.com/2017/12/limit-switch-micro-limit-switch-working-application.html)
 * ![IMAGE](https://cdn.shopify.com/s/files/1/0103/0094/8537/products/limit-switch_1024x1024@2x.jpg?v=1536142024)
+
   9. Arduino board
+
 *![image link](https://www.makerlab-electronics.com/my_uploads/2016/06/arduino-uno-r3-02.jpg)
+
   10. card boards.
