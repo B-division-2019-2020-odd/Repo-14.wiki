@@ -33,8 +33,11 @@ ENGINEERING EXPLORATION
   1. DC-DC LM2596 BUCK CONVERTER
      * PRINCIPLE: it is a stepdown converter which stepdowns the voltage.
        ![image link](https://www.mpja.com/images/30148-large.jpg) 
-  2. 16*2 LCD: 
+
+  2. 16*2 LCD:
+ 
       ![image link](https://5.imimg.com/data5/VG/FY/MY-43948449/16-x-2-lcd-display-500x500.jpg)
+
   3. 360 degree continuous rotation servo motor 
      *  Principle of working :
       Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled 
@@ -54,6 +57,7 @@ ENGINEERING EXPLORATION
 * ![IMAGE](https://www.electronicscomp.com/image/cache/catalog/ir-sensor-module-india-228x228.jpg)
   7. buttons
 *![image link](https://upload.wikimedia.org/wikipedia/commons/a/af/Arcade_video_game_buttons.jpg) 
+
   8. Micro Limit switch  
     * Micro limit switches are much smaller in size than an ordinary limit switch. This permits them to be used in small 
       spaces that would not be accessible to the larger device. The actuating lever of micro limit switch requires only a 
