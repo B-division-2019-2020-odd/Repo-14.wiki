@@ -70,7 +70,7 @@ ENGINEERING EXPLORATION
       small amount of movement to cause the contacts to change position.[image link](https://www.yourelectricalguide.com/2017/12/limit-switch-micro-limit-switch-working-application.html)
 * ![IMAGE](https://cdn.shopify.com/s/files/1/0103/0094/8537/products/limit-switch_1024x1024@2x.jpg?v=1536142024)
 
-  9. Arduino board
+ 9. Arduino board
 
 *![image link](https://www.makerlab-electronics.com/my_uploads/2016/06/arduino-uno-r3-02.jpg)
 
