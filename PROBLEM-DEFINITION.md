@@ -1,5 +1,5 @@
 
-### QUESTIONAIRE
+### QUESTIONAIRE :-
 * How much can it cost?	about 3500/-  :- C
 * Manufacturing duration of Machine? 3 months :-C
 * Whether it shows completion of process? YES :-F
@@ -11,7 +11,7 @@
 * Can it validate money inserted? YES :- F
 * Can it contain separate storage? YES:- O
 * What is the storage capacity of container? 300g :-C 
-# PCC CHART
+# PCC CHART :-
 |objective|Portable|Easy to use|Separate Storage|Safety|Score|
 |--|--|--|--|--|--|
 |Portable|-|0|0|0|0|
