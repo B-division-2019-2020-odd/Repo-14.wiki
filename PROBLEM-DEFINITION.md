@@ -4,9 +4,9 @@
 * What is the mode of operation?	Automatic	-	YES	-
 * What is the size of the system?	Portable	YES	-	-
 * What is the minimum weight it can carry	about 800 grams	-	-	YES
-* What are the features to be expected?	Easy to use	YES	-	-
-* Is it safe to use?	Yes	YES	-	-
-* Can it validate money inserted?	YES	-	YES	-
+* What are the features to be expected?	Easy to use	 YES	-	-
+* Is it safe to use?	     	YES	-	-
+* Can it validate money inserted?		-	YES	-
 # Problem definition version 1.1
 A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
