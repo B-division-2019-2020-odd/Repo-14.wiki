@@ -1,5 +1,5 @@
 
-### QUESTIONS	AMSWER	OBJECTTIVE	FUNCTION	CONSTRAINT
+### QUESTIONAIRE
 * How much can it cost?	about 3500/-	-	-	YES
 * What is the mode of operation?	Automatic	-	YES	-
 * What is the size of the system?	Portable	YES	-	-
