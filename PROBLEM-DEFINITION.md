@@ -1,6 +1,7 @@
 
 ### QUESTIONAIRE
 * How much can it cost?	about 3500/-  :- C
+* Manufacturing duration of Machine? 3 months :-C
 * What is the mode of operation?	Automatic :-F 
 * Is it portable? YES:- O
 * What is the maximum weight it can carry	about 300 grams	:- C
@@ -10,7 +11,7 @@
 * Can it contain separate storage? YES:- O
 * What is the storage capacity of container? 200g :-C 
 # Problem definition version 1.1
-A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
+A vending machine that is easy to use, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
 Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must be fast working, aim to reduce human labour, must be safe and easy to use, must display cost and quantity.
