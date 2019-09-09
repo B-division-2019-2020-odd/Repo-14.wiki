@@ -2,12 +2,12 @@
 ### QUESTIONAIRE
 * How much can it cost?	about 3500/-  :- C
 * What is the mode of operation?	Automatic :-F 
-* Is it portable? Yes:- O
+* Is it portable? YES:- O
 * What is the maximum weight it can carry	about 300 grams	:- C
 * What are the features to be expected?	Easy to use :- O
-* Is it safe to use?:- O
-* Can it validate money inserted? :- F
-* Can it contain separate storage?:- O
+* Is it safe to use? YES :- O
+* Can it validate money inserted? YES :- F
+* Can it contain separate storage? YES:- O
 * What is the storage capacity of container? 200g :-C 
 # Problem definition version 1.1
 A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
