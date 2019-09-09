@@ -5,7 +5,7 @@
 * Whether it shows completion of process? YES :-F
 * What is the mode of operation?	Automatic :-F 
 * Is it portable? YES:- O
-* What is the maximum weight it can carry	about 300 grams	:- C
+* What is the maximum weight it can carry?	about 300 grams	:- C
 * What are the features to be expected?	Easy to use :- O
 * Is it safe to use? YES :- O
 * Can it validate money inserted? YES :- F
