@@ -2,6 +2,7 @@
 ### QUESTIONAIRE
 * How much can it cost?	about 3500/-  :- C
 * Manufacturing duration of Machine? 3 months :-C
+* Whether it shows completion of process? YES :-F
 * What is the mode of operation?	Automatic :-F 
 * Is it portable? YES:- O
 * What is the maximum weight it can carry	about 300 grams	:- C
