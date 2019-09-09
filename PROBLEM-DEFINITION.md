@@ -12,10 +12,12 @@
 * Can it contain separate storage? YES:- O
 * What is the storage capacity of container? 300g :-C 
 # Problem definition version 1.1
-A vending machine that is easy to use, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+A vending machine should be is easy to use, automatic, safe for use portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
+A vending machine should be is easy to use, automatic, safe for use portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour, must be safe and easy to use.
 
 # Problem definition version 1.3
-The vending machine for vending popcorn should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a maximum weight of 3kg .The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.It should be portable and must automatically start when needed.
+A vending machine should be is easy to use, automatic, safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour, must be safe and easy to use.It must bear a maximum weight of 3kg .The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.
