@@ -11,6 +11,14 @@
 * Can it validate money inserted? YES :- F
 * Can it contain separate storage? YES:- O
 * What is the storage capacity of container? 300g :-C 
+# PCC CHART
+|objective|Portable|Easy to use|Separate Storage|Safety|Score|
+|--|--|--|--|--|--|
+|Portable|-|0|0|0|0|
+|Easy to use|1|-|1|0|2|
+|Separate Storage|1|1|-|0|2|
+|Safety|1|1|1|-|3|
+
 # Problem definition version 1.1
 A vending machine should be is easy to use, automatic, safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
