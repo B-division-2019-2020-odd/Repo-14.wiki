@@ -1,15 +1,12 @@
 ## BLACK BOX
 |SL.No|INPUTS|          |SL.No|OUTPUTS|
 |--|--|--|--|--|
-|1|Energy|        |1|Energy|
-| |> Electrical energy|      | |> Heat and sound energy|
-|2|Material|__SYSTEM___|2|MATERIAL|
-| |> Token|           | |> Product|
-|3|DATA|         |3|DATA|
-| |> Product code|      | |> Display action| 
+|1|Energy (Electricity)|        |1|Energy (Heat,beep sound)|
+|2|Material (Material)|__SYSTEM___|2|MATERIAL (Product)|
+|3|DATA (Product code)|         |3|DATA (Display action)|
 
- ## USER AUTHENTICATION AND SYSTEM BEHAVIOUR
- |SL.no|User Authentication|System Behaviour|
+ ## USER ACTION AND SYSTEM BEHAVIOUR
+ |SL.no|User Action|System Behaviour|
  |-----|-----|-----|
  |1|Inserting Token|> Accepting Token|
  | |               |> Verifying Token|
