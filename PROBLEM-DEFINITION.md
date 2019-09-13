@@ -2,7 +2,7 @@
 # DESIGNERS:
                 CHETANKUMAR  218
                 SHASHANK     219
-                SNEHIT       227
+                SNEHITH       227
                 VINAY        248
  ## QUESTIONAIRE:-
  |Questions|Answer|Objectives|Constraints|Functions|
