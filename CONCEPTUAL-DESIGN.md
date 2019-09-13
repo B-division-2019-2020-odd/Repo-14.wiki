@@ -10,8 +10,21 @@
  |-----|-----|-----|
  |1|Inserting Token|> Accepting Token|
  | |               |> Verifying Token|
- |2|Inserting Product Code|> Read and Verify Code|
- |3|Dispense the item|> Collect the item| 
+
+ |SL.no|User Action|System Behaviour|
+ |----|-----|------|
+ |2|Read the product code|Display the product code|
+
+ |SL.no|User Action|System Behaviour|
+ |----|-----|-----|
+ |3|Inserting Product Code|> Read the code|
+ |  |              |Verify code|
+
+ |SL.no|User Action|System Behaviour|
+ |---|----|-----|
+ |4|Dispense the item|> Collect the item|
+  
+
 ## LIST OF FUNCTIONS OF SYSTEM
  |SL.no|Function|
  |----|----|
