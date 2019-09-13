@@ -17,7 +17,8 @@
  |Is it safe to use?|YES|yes|-|-|
  |Can it validate token inserted?|YES|-|-|yes|
  |Can it contain separate storage?|YES|-|-|yes|
- |What is the storage capacity of container?|300g|-|yes|-| 
+ |What is the storage capacity of container?|300g|-|yes|-|
+ |What is the size of the system|1-1-1 feet|-|yes|-|
 # PCC CHART :-
 |objective|Portable|Easy to use|Mode of operation|Safety|Score|
 |--|--|--|--|--|--|
@@ -25,22 +26,34 @@
 |Easy to use|1|-|0|0|1|
 |Mode of operation|1|0|-|0|1|
 |Safety|1|1|1|-|3|
- 
-### OBJECTIVES
- 1.Safety
- 2.Portability
- 3.Easy to use
- 4.Mode of operation
-# Problem definition version 1.1
-A vending machine should be is easy to use,safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+
+ # Problem definition version 1.1
+|SL.no|OBJECTIVES|
+|---|----|
+|1|Safety|
+|2|Portability|
+|3|Easy to use|
+|4|Mode of operation|
+
+A vending machine should be is easy to use,safe for use, portable,automatic mode of operation.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
-#CONSTRAINTS.
- 1.Maximum cost 3500.
- 2
-A vending machine should be is easy to use, automatic, safe for use portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
-Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour.
+ |SL.no|CONSTRAINTS|
+ |-|----|
+ |1|Maximum cost|
+ |2|Capacity|
+ |3|Duration to prepare the system|
+ |4|Size of the system|
+
+ A vending machine should be is easy to use, automatic mode of operation, safe for use,portable.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should vend popcorn. It must reduce human labour.
 
 # Problem definition version 1.3
-A vending machine should be is easy to use, automatic, safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
-Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour, must be safe and easy to use.It must bear a maximum weight of 3kg .The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.
+|SL.no|FUNCTIONS|
+|-----|-----|
+|1|Detection and verifying code|
+|2|Accept the token inserted| 
+|3|Validate the token|
+|4|Dispense the item|  
+A vending machine should be is easy to use, automatic mode of operation, safe for use, portable.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should vend popcorn. It must reduce human labour.It must bear a maximum weight of 3kg .The machine must detect and verify the given code for the item from the user.It must accept token inserted, must validate the token and dispense the desired item with display of cost and quantity vended.
