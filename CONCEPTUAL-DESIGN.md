@@ -34,3 +34,11 @@
  |4|Accepting and verifying product code|
  |5|Dispense the item|
  |6|Display end task|
+
+## MORPHOLOGICAL CHART.
+ |Function|Mean 1|Mean 2|Mean 3|Mean 4|
+ |-------|------|-----|----|----|
+ |1.|      |      |     |     |
+ |2.|    |     |     |      |
+ |3.|    |    |     |    |
+ |4.|   |    |    |    | 
