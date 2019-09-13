@@ -2,7 +2,7 @@
 |SL.No|INPUTS|          |SL.No|OUTPUTS|
 |--|--|--|--|--|
 |1|Energy (Electricity)|        |1|Energy (Heat,beep sound)|
-|2|Material (Material)|__SYSTEM___|2|MATERIAL (Product)|
+|2|Material (Material)|__SYSTEM__|2|MATERIAL (Product)|
 |3|DATA (Product code)|         |3|DATA (Display action)|
 
  ## USER ACTION AND SYSTEM BEHAVIOUR
