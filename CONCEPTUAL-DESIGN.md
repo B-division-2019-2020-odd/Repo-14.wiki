@@ -17,6 +17,7 @@
  |3|Dispense the item|> Collect the item| 
 ## LIST OF FUNCTIONS OF SYSTEM
  |SL.no|Function|
+ |----|----|
  |1|Inserting token|
  |2|Accepting and verifying token|
  |3|Inserting product code|
