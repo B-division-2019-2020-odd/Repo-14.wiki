@@ -1,26 +1,38 @@
-
-### QUESTIONAIRE :-
-* How much can it cost?	about 3500/-  :- C
-* Manufacturing duration of Machine? 3 months :-C
-* Whether it shows completion of process? YES :-F
-* What is the mode of operation?	Automatic :-F 
-* Is it portable? YES:- O
-* What is the maximum weight it can carry?	about 300 grams	:- C
-* What are the features to be expected?	Easy to use :- O
-* Is it safe to use? YES :- O
-* Can it validate money inserted? YES :- F
-* Can it contain separate storage? YES:- O
-* What is the storage capacity of container? 300g :-C 
+# CLIENT:
+# DESIGNERS:
+                @CHETANKUMAR
+                @SHASHANK
+                @SNEHIT
+                @VINAY 
+ ## QUESTIONAIRE:-
+ |Questions|Answer|Objectives|Constraints|Functions|
+ |-----|-----|-----|-----|-----|
+ |How much can it cost?|about 3500|-|yes|-|
+ |What is the mode of operation|Automatic|yes|-|-|  
+ |Manufacturing duration of Machine?|3 months|-|yes|-|
+ |Whether it shows completion of process?|YES|-|-|yes|
+ |Is it portable?|YES|yes|-|-|
+ |What is the maximum weight it can carry|about 300 grams|-|yes|-|
+ |What are the features to be expected?|Easy to use|yes|-|-|
+ |Is it safe to use?|YES|yes|-|-|
+ |Can it validate token inserted?|YES|-|-|yes|
+ |Can it contain separate storage?|YES|-|-|yes|
+ |What is the storage capacity of container?|300g|-|yes|-| 
 # PCC CHART :-
-|objective|Portable|Easy to use|Separate Storage|Safety|Score|
+|objective|Portable|Easy to use|Mode of operation|Safety|Score|
 |--|--|--|--|--|--|
 |Portable|-|0|0|0|0|
-|Easy to use|1|-|1|0|2|
-|Separate Storage|1|1|-|0|2|
+|Easy to use|1|-|0|0|1|
+|Mode of operation|1|0|-|0|1|
 |Safety|1|1|1|-|3|
-
+ 
+### OBJECTIVES
+ 1.Safety
+ 2.Portability
+ 3.Easy to use
+ 4.Mode of operation
 # Problem definition version 1.1
-A vending machine should be is easy to use, automatic, safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
+A vending machine should be is easy to use,safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
 A vending machine should be is easy to use, automatic, safe for use portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
