@@ -33,7 +33,7 @@
 |1|Safety|
 |2|Portability|
 |3|Easy to use|
-|4|Mode of operation|
+|4|Mode of operation:Automatic|
 
 A vending machine should be is easy to use,safe for use, portable,automatic mode of operation.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
@@ -42,8 +42,8 @@ A vending machine should be is easy to use,safe for use, portable,automatic mode
  |-|----|
  |1|Maximum cost of Rs 3500|
  |2|Capacity of 300|
- |3|Duration to prepare the system|
- |4|Size of the system|
+ |3|Duration to prepare the system is of 3 months|
+ |4|Size of the system:1-1-1 feet|
 
  A vending machine should be is easy to use, automatic mode of operation, safe for use,portable.A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should vend popcorn. It must reduce human labour.
