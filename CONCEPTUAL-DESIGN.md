@@ -2,8 +2,8 @@
 |Sl.No|INPUTS|          |Sl.No|OUTPUTS|
 |--|--|--|--|--|
 |1|Energy|        |1|Energy|
-| |* Electrical energy|      | |* Heat energy|
+| |> Electrical energy|      | |> Heat and sound energy|
 |2|Material|__SYSTEM___|2|MATERIAL|
-| |* Money|           | |*Product|
+| |> Token|           | |> Product|
 |3|DATA|         |3|DATA|
-| |* Product code|      | |* Display action|  
+| |> Product code|      | |> Display action|  
