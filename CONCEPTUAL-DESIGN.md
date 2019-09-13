@@ -1,5 +1,5 @@
 ## BLACK BOX
-|Sl.No|INPUTS|          |Sl.No|OUTPUTS|
+|SL.No|INPUTS|          |SL.No|OUTPUTS|
 |--|--|--|--|--|
 |1|Energy|        |1|Energy|
 | |> Electrical energy|      | |> Heat and sound energy|
