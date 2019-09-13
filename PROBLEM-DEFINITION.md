@@ -1,9 +1,9 @@
 # CLIENT:
 # DESIGNERS:
-                @CHETANKUMAR
-                @SHASHANK
-                @SNEHIT
-                @VINAY 
+                CHETANKUMAR  218
+                SHASHANK     219
+                SNEHIT       227
+                VINAY        248
  ## QUESTIONAIRE:-
  |Questions|Answer|Objectives|Constraints|Functions|
  |-----|-----|-----|-----|-----|
@@ -40,8 +40,8 @@ A vending machine should be is easy to use,safe for use, portable,automatic mode
 # Problem definition version 1.2
  |SL.no|CONSTRAINTS|
  |-|----|
- |1|Maximum cost|
- |2|Capacity|
+ |1|Maximum cost of Rs 3500|
+ |2|Capacity of 300|
  |3|Duration to prepare the system|
  |4|Size of the system|
 
