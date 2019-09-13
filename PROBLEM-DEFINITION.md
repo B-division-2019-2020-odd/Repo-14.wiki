@@ -35,8 +35,11 @@
 A vending machine should be is easy to use,safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
+#CONSTRAINTS.
+ 1.Maximum cost 3500.
+ 2
 A vending machine should be is easy to use, automatic, safe for use portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
-Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour, must be safe and easy to use.
+Machine can cost atmost 3500/-, having capacity to bear a weight of 300 g .The machine should be portable, should vend popcorn. It must reduce human labour.
 
 # Problem definition version 1.3
 A vending machine should be is easy to use, automatic, safe for use, portable ; it should have separate storage .A machine which can store and vend only one item, displaying cost and quantity of item taken,and with safe dispensing system.
