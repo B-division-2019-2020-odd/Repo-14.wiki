@@ -1,11 +1,11 @@
-## BLACK BOX
+## BLACK BOX :-
 |SL.No|INPUTS|          |SL.No|OUTPUTS|
 |--|--|--|--|--|
-|1|Energy (Electricity)|        |1|Energy (Heat,beep sound)|
-|2|Material (Material)|__SYSTEM__|2|MATERIAL (Product)|
+|1|ENERGY (Electricity)|        |1|ENERGY (Heat,beep sound)|
+|2|MATERIAL (Token)|__SYSTEM__|2|MATERIAL (Product)|
 |3|DATA (Product code)|         |3|DATA (Display action)|
 
- ## USER ACTION AND SYSTEM BEHAVIOUR
+ ## USER ACTION AND SYSTEM BEHAVIOUR :-
  |SL.no|User Action|System Behaviour|
  |-----|-----|-----|
  |1|Inserting Token|> Accepting Token|
@@ -25,7 +25,7 @@
  |4|Dispense the item|> Collect the item|
   
 
-## LIST OF FUNCTIONS OF SYSTEM
+## LIST OF FUNCTIONS OF SYSTEM :-
  |SL.no|Function|
  |----|----|
  |1|Inserting token|
@@ -35,7 +35,7 @@
  |5|Dispense the item|
  |6|Display end task|
 
-## MORPHOLOGICAL CHART.
+## MORPHOLOGICAL CHART :-
  |Function|Mean 1|Mean 2|Mean 3|Mean 4|
  |-------|------|-----|----|----|
  |1.|      |      |     |     |
