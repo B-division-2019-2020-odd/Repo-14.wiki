@@ -8,8 +8,8 @@
  ## USER ACTION AND SYSTEM BEHAVIOUR :-
  |SL.no|User Action|System Behaviour|
  |-----|-----|-----|
- |1|Inserting Token|> Accepting Token|
- | |               |> Verifying Token|
+ |1|Inserting Token|>Accepting Token|
+ | |               |>Verifying Token|
 
  |SL.no|User Action|System Behaviour|
  |----|-----|------|
@@ -17,12 +17,12 @@
 
  |SL.no|User Action|System Behaviour|
  |----|-----|-----|
- |3|Inserting Product Code|> Read the code|
- |  |              |Verify code|
+ |3|Inserting Product Code|>Read the code|
+ |  |              |>Verify code|
 
  |SL.no|User Action|System Behaviour|
  |---|----|-----|
- |4|Dispense the item|> Collect the item|
+ |4|Dispense the item|Collect the item|
   
 
 ## LIST OF FUNCTIONS OF SYSTEM :-
