@@ -34,7 +34,8 @@
  |4|Accepting and verifying product code|
  |5|Dispense the item|
  |6|Display end task|
-
+## GLASS BOX:-
+![GLASS BOX](https://user-images.githubusercontent.com/54584413/65111665-8a7cd900-d9fa-11e9-83f1-c923c11eeea1.png)
 ## MORPHOLOGICAL CHART :-
  |Function|Mean 1|Mean 2|Mean 3|Mean 4|
  |-------|------|-----|----|----|
