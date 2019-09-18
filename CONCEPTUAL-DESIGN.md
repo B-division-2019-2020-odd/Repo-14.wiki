@@ -34,6 +34,8 @@
  |4|Accepting and verifying product code|
  |5|Dispense the item|
  |6|Display end task|
+## FUNCTION TREE:-
+![FUNCTION TREE](https://user-images.githubusercontent.com/54584413/65111973-8c936780-d9fb-11e9-99bb-59dc540cad25.png)
 ## GLASS BOX:-
 ![GLASS BOX](https://user-images.githubusercontent.com/54584413/65111665-8a7cd900-d9fa-11e9-83f1-c923c11eeea1.png)
 ## MORPHOLOGICAL CHART :-
