@@ -41,7 +41,7 @@
 ## MORPHOLOGICAL CHART :-
  |Function|Mean 1|Mean 2|Mean 3|Mean 4|
  |-------|------|-----|----|----|
- |1.|      |      |     |     |
- |2.|    |     |     |      |
- |3.|    |    |     |    |
- |4.|   |    |    |    | 
+ |1.|Inserting the Token      |Swipe      |  Insert and remove   | Scan    |Insert|
+ |2.| Token    |  Sensors   |   Cam sensor  |   IR sensor   |Proximity Sensor|
+ |3.|  End Task  | Display   |Beep sound     |  Buzzer  |Voice stating"Process completed"|
+ |4.|Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual| 
