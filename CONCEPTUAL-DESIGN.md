@@ -35,13 +35,14 @@
  |5|Dispense the item|
  |6|Display end task|
 ## FUNCTION TREE:-
-
+![FLOW CHART](https://user-images.githubusercontent.com/54584413/65216243-e4020800-dacd-11e9-8d0a-da6f1b172afb.png)
 ## GLASS BOX:-
 ![GLASS BOX](https://user-images.githubusercontent.com/54584413/65111665-8a7cd900-d9fa-11e9-83f1-c923c11eeea1.png)
 ## MORPHOLOGICAL CHART :-
  |Function|Mean 1|Mean 2|Mean 3|Mean 4|
  |-------|------|-----|----|----|
  |1.Inserting the Token      |Swipe      |  Insert and remove   | Scan    |Insert|
- |2. Token    |  Sensors   |   Cam sensor  |   IR sensor   |Proximity Sensor|
+ |2. Verifying Token    |  Sensors   |   Cam sensor  |   IR sensor   |Proximity Sensor|
+ |3.Inserting product code|Pin|Passward|
  |3.  End Task  | Display   |Beep sound     |  Buzzer  |Voice stating"Process completed"|
  |4.Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual| 
