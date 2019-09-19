@@ -35,7 +35,7 @@
  |5|Dispense the item|
  |6|Display end task|
 ## FUNCTION TREE:-
-![FLOW CHART](https://user-images.githubusercontent.com/54584413/65216243-e4020800-dacd-11e9-8d0a-da6f1b172afb.png)
+
 ## GLASS BOX:-
 ![GLASS BOX](https://user-images.githubusercontent.com/54584413/65111665-8a7cd900-d9fa-11e9-83f1-c923c11eeea1.png)
 ## MORPHOLOGICAL CHART :-
