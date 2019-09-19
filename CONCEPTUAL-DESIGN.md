@@ -43,6 +43,7 @@
  |-------|------|-----|----|----|
  |1.Inserting the Token      |Swipe      |  Insert and remove   | Scan    |Insert|
  |2. Verifying Token    |  Sensors   |   Cam sensor  |   IR sensor   |Proximity Sensor|
- |3.Inserting product code|Pin|Passward|
- |3.  End Task  | Display   |Beep sound     |  Buzzer  |Voice stating"Process completed"|
- |4.Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual| 
+ |3.Inserting product code|Pin|Password|QR code|Image|
+ |4.Measurement|Weighing sensor|weighing machine|measured compartments||
+ |5.  End Task  | Display   |Beep sound     |  Buzzer  |Voice stating"Process completed"|
+ |6.Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual| 
