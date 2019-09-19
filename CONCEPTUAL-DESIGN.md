@@ -1,4 +1,6 @@
 ## BLACK BOX :-
+![Black box](https://user-images.githubusercontent.com/54529703/65218547-5544b980-dad4-11e9-9120-b1d6cc216da8.png)
+
 |SL.No|INPUTS|          |SL.No|OUTPUTS|
 |--|--|--|--|--|
 |1|ENERGY (Electricity)|        |1|ENERGY (Heat,beep sound)|
