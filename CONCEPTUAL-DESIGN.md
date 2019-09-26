@@ -1,4 +1,4 @@
-## BLACK BOX :-
+## BLACK BOX REPRESENTATION :-
 ![Black box](https://user-images.githubusercontent.com/54529703/65218547-5544b980-dad4-11e9-9120-b1d6cc216da8.png)
 
 |SL.No|INPUTS|          |SL.No|OUTPUTS|
