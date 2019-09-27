@@ -39,7 +39,7 @@
 ## FUNCTION TREE:-
 ![FLOW CHART](https://user-images.githubusercontent.com/54584413/65217512-da7a9f00-dad1-11e9-80b0-ba3f1517ec51.png)
 ## GLASS BOX:-
-
+![glass box](https://user-images.githubusercontent.com/54529703/65747519-45a22200-e11f-11e9-9ed5-f33f3c616dcd.jpeg)
 ## MORPHOLOGICAL CHART :-
  |Function|Mean 1|Mean 2|Mean 3|Mean 4|
  |-------|------|-----|----|----|
