@@ -1,4 +1,4 @@
-## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES:-
+## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES :-
 |OBJECTIVES|WEIGHTAGE|
 |------|-------|
 |1.Safety|10   |
@@ -8,7 +8,7 @@
 |5.Mode of operation|5   |
 |6.Use of standard parts| 6  | 
 
-## PUGH CHART:-
+## PUGH CHART :-
 |OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--------|-------|--------|-------|--------|
 |Safety|      |    |     |      |
