@@ -1,6 +1,6 @@
 ## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES :-
 |OBJECTIVES|WEIGHTAGE|
-|------|-------|
+|-------||--------|
 |1.Safety|10   |
 |2.Portability|  9  |
 |3.Cost|7  |
