@@ -1,22 +1,22 @@
 ## WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES :-
-|OBJECTIVES|WEIGHTAGE|
-|-------||--------|
-|1.Safety|10   |
-|2.Portability|  9  |
-|3.Cost|7  |
-|4.Easy to use|  8   |
-|5.Mode of operation|5   |
-|6.Use of standard parts| 6  | 
+|SL.no|OBJECTIVES|WEIGHTAGE|
+|-----|-------|--------|
+|1|Safety|10   |
+|2|Portability|  9  |
+|3|Cost|7  |
+|4|Easy to use|  8   |
+|5|Mode of operation|5   |
+|6|Use of standard parts| 6  | 
 
 ## PUGH CHART :-
-|OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
-|--------|-------|--------|-------|--------|
-|Safety|      |    |     |      |
-|Portability|    |    |    |   |
-|Cost|    |     |    |     |
-|Easy to use|     |     |     |       |
-|Mode of operation|     |     |     |      |
-|Use of standard parts|     |     |     |      |
+|SL.no|OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|-----|--------|-------|--------|-------|--------|
+|1|Safety|      |    |     |      |
+|2|Portability|    |    |    |   |
+|3|Cost|    |     |    |     |
+|4|Easy to use|     |     |     |       |
+|5|Mode of operation|     |     |     |      |
+|6|Use of standard parts|     |     |     |      |
 |+Score|      |      |      |       |
 |-Score|      |       |      |       |
 |Total|     |      |       |       |        
