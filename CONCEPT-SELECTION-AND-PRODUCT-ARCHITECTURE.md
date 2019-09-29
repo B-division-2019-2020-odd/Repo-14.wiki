@@ -19,7 +19,8 @@
 |6.Use of standard parts|     |     |     |      |
 |+Score|      |      |      |       |
 |-Score|      |       |      |       |
-|Total|     |      |       |       |      
+|Total|     |      |       |       | 
+     
 The best concept selected is:
 ## JUSTIFICATION
 |Design idea no|Objective|Score given|Justification|
