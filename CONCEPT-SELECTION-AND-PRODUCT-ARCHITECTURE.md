@@ -29,4 +29,22 @@ The best concept selected is:
 |1|Cost|   |     |
 ||Easy to use|    |     |
 ||Mode of operation|    |    |
-||Use of standard parts|    |    |    
+||**Use of standard parts**|    |    |  
+||Safety|   |   |
+||Portability|   |    |
+|2|Cost|   |     |
+||Easy to use|     |     |
+||Mode of operation|    |     |
+||**Use of standard parts**|   |    |   
+||Safety|    |      |
+||Portability|    |     |
+|3|Cost|    |     |
+||Easy to use|   |    |
+||Mode of operation|    |     |
+||**Use of standard parts**|
+||Safety|    |    |
+||Portability|    |    |
+|4|Cost|    |    |
+||Easy to use|    |    |
+||Mode of operation|   |    |
+||**use of standard parts**
