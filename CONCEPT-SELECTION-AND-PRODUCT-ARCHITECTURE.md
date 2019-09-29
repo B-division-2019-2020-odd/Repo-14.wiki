@@ -19,4 +19,14 @@
 |6|Use of standard parts|     |     |     |      |
 |+Score|      |      |      |       |
 |-Score|      |       |      |       |
-|Total|     |      |       |       |        
+|Total|     |      |       |       |      
+The best concept selected is:
+## JUSTIFICATION
+|Design idea no|Objective|Score given|Justification|
+|------|-------|------|------|
+|1|Safety|   |        |
+|2|Portability|   |     |
+|3|Cost|   |     |
+|4|Easy to use|    |     |
+|5|Mode of operation|    |    |
+|6|Use of standard parts|    |    |    
