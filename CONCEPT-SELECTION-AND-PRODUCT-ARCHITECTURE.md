@@ -47,4 +47,5 @@ The best concept selected is:
 |4|Cost|    |    |
 ||Easy to use|    |    |
 ||Mode of operation|   |    |
-||**use of standard parts**
+||**use of standard parts**|
+# The selected concept design type is:-
