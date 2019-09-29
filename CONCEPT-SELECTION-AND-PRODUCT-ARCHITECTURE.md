@@ -9,14 +9,14 @@
 |6|Use of standard parts| 6  | 
 
 ## PUGH CHART :-
-|SL.no|OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
-|-----|--------|-------|--------|-------|--------|
-|1|Safety|      |    |     |      |
-|2|Portability|    |    |    |   |
-|3|Cost|    |     |    |     |
-|4|Easy to use|     |     |     |       |
-|5|Mode of operation|     |     |     |      |
-|6|Use of standard parts|     |     |     |      |
+|OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|--------|-------|--------|-------|--------|
+|1.Safety|      |    |     |      |
+|2.Portability|    |    |    |   |
+|3.Cost|    |     |    |     |
+|4.Easy to use|     |     |     |       |
+|5.Mode of operation|     |     |     |      |
+|6.Use of standard parts|     |     |     |      |
 |+Score|      |      |      |       |
 |-Score|      |       |      |       |
 |Total|     |      |       |       |      
@@ -24,9 +24,9 @@ The best concept selected is:
 ## JUSTIFICATION
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
-|1|Safety|   |        |
-|2|Portability|   |     |
-|3|Cost|   |     |
-|4|Easy to use|    |     |
-|5|Mode of operation|    |    |
-|6|Use of standard parts|    |    |    
+||Safety|   |        |
+||Portability|   |     |
+|1|Cost|   |     |
+||Easy to use|    |     |
+||Mode of operation|    |    |
+||Use of standard parts|    |    |    
