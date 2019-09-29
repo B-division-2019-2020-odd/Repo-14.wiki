@@ -42,4 +42,8 @@
  |3.Inserting product code|Pin|Password|QR code|Image|
  |4.Measurement|Weighing sensor|weighing machine|measured compartments||
  |5.  End Task  | Display   |Beep sound     |  Buzzer  |Voice stating"Process completed"|
- |6.Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual| 
+ |6.Dispensing    |  Conveyor Belt |  Spring  | Gear drives   |Automatic/Manual|
+ 
+## FRAMEWORK :-
+###   DESIGN-1
+![FRAMEWORK](https://user-images.githubusercontent.com/54529703/65833548-235efe80-e2ef-11e9-9925-7fdcc19afe1a.jpeg))
