@@ -21,7 +21,7 @@
 |-Score|  5    |   -    |   17   |       |
 |Total|   51 |    -  |  11     |       | 
      
-# The best concept selected is:
+# The best concept selected is: DESIGN-1
 ## JUSTIFICATION
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
