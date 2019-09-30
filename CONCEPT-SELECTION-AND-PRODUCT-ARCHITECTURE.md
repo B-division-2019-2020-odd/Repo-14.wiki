@@ -11,15 +11,15 @@
 ## PUGH CHART :-
 |OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--------|-------|--------|-------|--------|
-|1.Safety|  +    |   DATUM   |     |      |
-|2.Portability|  |   DATUM   |    |   |
-|3.Cost|   +  |  DATUM     |    |     |
-|4.Easy to use|  +    |  DATUM     |     |       |
-|5.Mode of operation|  +   |  DATUM     |     |      |
-|6.Use of standard parts|  +    |    DATUM   |     |      |
-|+Score| -     |      |      |       |
-|-Score|  -    |       |      |       |
-|Total|    - |      |       |       | 
+|1.Safety|  ++    |   DATUM   |  -   |      |
+|2.Portability| + |   DATUM   |  +  |   |
+|3.Cost|   +  |  DATUM     |  -   |     |
+|4.Easy to use|  +    |  DATUM     |  +   |       |
+|5.Mode of operation| -  |  DATUM     | +    |      |
+|6.Use of standard parts|  ++    |    DATUM   |  +   |      |
+|+Score| 56    |  -    |   28   |       |
+|-Score|  5    |   -    |   17   |       |
+|Total|   51 |    -  |  11     |       | 
      
 # The best concept selected is:
 ## JUSTIFICATION
