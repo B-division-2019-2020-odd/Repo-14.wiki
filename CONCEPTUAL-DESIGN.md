@@ -47,6 +47,8 @@
 ## FRAMEWORK :-
 ###   DESIGN-1
 ![FRAMEWORK](https://user-images.githubusercontent.com/54529703/65833548-235efe80-e2ef-11e9-9925-7fdcc19afe1a.jpeg)
- ###  DESIGN -2 
+ ###  DESIGN-2 
 ![FRAMEWORK](https://user-images.githubusercontent.com/54584413/65869325-dd11aa00-e397-11e9-9a5b-b05403b0fbfb.png)
+###   DESIGN-3
+![FRAMEWORK](https://user-images.githubusercontent.com/54584413/65869679-86f13680-e398-11e9-80e7-044be5833672.png)
 
