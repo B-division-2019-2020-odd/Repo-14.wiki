@@ -25,12 +25,12 @@
 ## JUSTIFICATION
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
-||Safety|   |        |
-||Portability|   |     |
-|1|Cost|   |     |
-||Easy to use|    |     |
-||Mode of operation|    |    |
-||**Use of standard parts**|    |    |  
+||Safety| +2  |        |
+||Portability| +1  |     |
+|1|Cost|  +1 |     |
+||Easy to use| +1   |     |
+||Mode of operation| -1   |    |
+||**Use of standard parts**| +2   |    |  
 ||Safety|   |   |
 ||Portability|   |    |
 |2|Cost|   |     |
