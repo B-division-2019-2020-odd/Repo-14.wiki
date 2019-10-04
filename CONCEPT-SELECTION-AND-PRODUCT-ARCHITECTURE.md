@@ -26,15 +26,15 @@
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
 ||Safety| +2  |    Due to small size and use of standard parts it is more safer   |
-||Portability| +1  |  As compared to other design it is  light in weight   |
+||Portability| +1  |  As compared to other design it is more light weight   |
 |1|Cost|  +1 |  The materials used are cheaper than other designs   |
 ||Easy to use| +1   |   Due to small size and light in weight it is easy to use  |
 ||Mode of operation| -1   |    |
 ||**Use of standard parts**| +2   |    |  
-||Safety|   |  In this design standard parts are not used so it is not safer |
-||Portability|   |  It is heavier compared to other design  |
-|2|Cost|   |  It is not cheaper compared to design 1    |
-||Easy to use|     |   Due to large size it is not easy to use |
+||Safety|   |   |
+||Portability|   |    |
+|2|Cost|   |     |
+||Easy to use|     |     |
 ||Mode of operation|    |     |
 ||**Use of standard parts**|   |    |   
 ||Safety|    |      |
@@ -50,3 +50,6 @@
 ||Mode of operation|   |    |
 ||**use of standard parts**|
 # The selected concept design type is:-
+
+### CLUSTERING FUNCTIONS AND SUB FUNCTIONS
+![clustring](https://user-images.githubusercontent.com/54584413/66185963-a3de8000-e69e-11e9-9da1-625180168a0b.png)
