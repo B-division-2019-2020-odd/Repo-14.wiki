@@ -31,25 +31,25 @@
 |1|Cost|  +1 |  The materials used are cheaper than other designs   |
 ||Easy to use| +1   |   Due to small size and light in weight it is easy to use  |
 ||Mode of operation| -1   |    |
-||**Use of standard parts**| +2   |    |  
+||**Use of standard parts**| +2   | standard parts are used   |  
 ||Safety|   |  - |
 ||Portability|   |  -  |
 |2|Cost|   | -    |
 ||Easy to use|     |  -  |
 ||Mode of operation|    |     |
-||**Use of standard parts**|   |    |   
+||**Use of standard parts**|   | standard parts are not used   |   
 ||Safety| As   |      |
 ||Portability|    |  It is more heavier compared to other designs    |
 |3|Cost|    | the materials used are more costlier    |
 ||Easy to use|   | as it is heavy and large size it is not easy to use   |
 ||Mode of operation|    |     |
-||**Use of standard parts**|
+||**Use of standard parts**|  |standard parts are not used|
 ||Safety|    |In this design standard parts are not used so it is not safer    |
 ||Portability|    |  As compared to other design it is not light in weight    |
 |4|Cost|    |  As compared to other design it  is costly    |
 ||Easy to use|    |  as it is heavy and large size it is not easy to use  |
 ||Mode of operation|   |    |
-||**use of standard parts**|
+||**use of standard parts**|   |Standard parts are not used|
 # The selected concept design type is:-
 ### Design 1
 ![Design1](https://user-images.githubusercontent.com/54584413/66188339-b65bb800-e6a4-11e9-9b65-2b3d6c1183c3.jpeg)
@@ -68,3 +68,9 @@
 |*Dispense the item|
 ## COMPONENTS HIERARCHY 
 ![Screenshot (35)](https://user-images.githubusercontent.com/54584413/66191482-0be79300-e6ac-11e9-987c-3a1043b27aad.png)
+## SYSTEM INTERACTION 
+Input
+
+|Interaction|Storage|Display|
+|--------|-----|-------|
+|
