@@ -101,6 +101,7 @@ STORAGE
 |Material interaction|No|Yes|Yes|
 
 JUSTIFICATION
+
 *In the vending machine the interaction between the storage and the input given is it check the availability of corn in the storage
 
 *IR sensors sense the availability of the corn in the storage and it is displayed in the LCD screen
@@ -118,6 +119,7 @@ DISPENSE
 |Material interaction|No|Yes|No|
 
 JUSTIFICATION
+
 *Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors
 
 *Power is required to to display the end task in the LCD screen
@@ -135,6 +137,7 @@ DISPLAY
 |Material interaction|No|Yes|No|
 
 JUSTIFICATION
+
 *Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors
 
 *Power is required to to display the end task in the LCD screen and data input is given to display the end task and product code
