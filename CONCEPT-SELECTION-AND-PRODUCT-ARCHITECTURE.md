@@ -56,3 +56,4 @@
 
 ## CLUSTERING FUNCTION AND SUB-FUNCTIONS
 ![Screenshot (33)](https://user-images.githubusercontent.com/54584413/66190594-02f5c200-e6aa-11e9-99f6-e02f14dab755.png)
+## COMPONENTS HIERARCHY 
