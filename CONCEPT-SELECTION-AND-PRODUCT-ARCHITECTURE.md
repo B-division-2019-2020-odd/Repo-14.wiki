@@ -32,22 +32,22 @@
 ||Easy to use| +1   |   Due to small size and light in weight it is easy to use  |
 ||Mode of operation| -1   |    |
 ||**Use of standard parts**| +2   |    |  
-||Safety|   |  In this design standard parts are not used so it is not safer |
-||Portability|   |  As compared to other design it is not light in weight   |
-|2|Cost|   | As compared to other design it  is costly    |
-||Easy to use|     |   Due to large size it is not easy to use  |
+||Safety|   |  - |
+||Portability|   |  -  |
+|2|Cost|   | -    |
+||Easy to use|     |  -  |
 ||Mode of operation|    |     |
 ||**Use of standard parts**|   |    |   
-||Safety|    |      |
-||Portability|    |     |
-|3|Cost|    |     |
-||Easy to use|   |    |
+||Safety| As   |      |
+||Portability|    |  It is more heavier compared to other designs    |
+|3|Cost|    | the materials used are more costlier    |
+||Easy to use|   | as it is heavy and large size it is not easy to use   |
 ||Mode of operation|    |     |
 ||**Use of standard parts**|
-||Safety|    |    |
-||Portability|    |    |
-|4|Cost|    |    |
-||Easy to use|    |    |
+||Safety|    |In this design standard parts are not used so it is not safer    |
+||Portability|    |  As compared to other design it is not light in weight    |
+|4|Cost|    |  As compared to other design it  is costly    |
+||Easy to use|    |  as it is heavy and large size it is not easy to use  |
 ||Mode of operation|   |    |
 ||**use of standard parts**|
 # The selected concept design type is:-
