@@ -50,6 +50,3 @@
 ||Mode of operation|   |    |
 ||**use of standard parts**|
 # The selected concept design type is:-
-
-### CLUSTERING FUNCTIONS AND SUB FUNCTIONS
-![clustring](https://user-images.githubusercontent.com/54584413/66185963-a3de8000-e69e-11e9-9da1-625180168a0b.png)
