@@ -82,11 +82,11 @@ INPUT
 
 JUSTIFICATION
 
-*In the vending machine the interaction between the storage and the input given is it check the availability of corn in the storage
-*Power is necessary to dispense the item and display in the LCD screen
-*Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors
-*Data input is given to display the end task and product code
-*The token inserted is collected in the collection box  
+*In the vending machine the interaction between the storage and the input given is it check the availability of corn in the storage.
+*Power is necessary to dispense the item and display in the LCD screen.
+*Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors.
+*Data input is given to display the end task and product code.
+*The token inserted is collected in the collection box.  
 
 STORAGE
 
