@@ -93,7 +93,9 @@ JUSTIFICATION
 Two storage stores the spices and the corn.The corn and spices are passed through servo motors.Then the mixture mix the spices and corn and then send to dispense stage. 
 
 DISPENSE
+
 |Interaction|Input|Storage|Display|
+|-----|-----|------|----|
 |Energy interaction|Yes|Yes|Yes|
 |Data interaction|No|No|Yes|
 |Material interaction|No|Yes|No|
