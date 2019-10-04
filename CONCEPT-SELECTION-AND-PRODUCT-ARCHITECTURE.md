@@ -71,11 +71,11 @@
 ## SYSTEM INTERACTION 
 INPUT
 
-|Interaction|Storage|Display|
-|--------|-----|-------|
-|Energy interaction|Yes|Yes|
-|Data interaction|Yes|no|
-|Material Interaction|Yes|no|
+|Interaction|Storage|Dispense|Display|
+|--------|-----|-------|----|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|Yes|no|No|
+|Material Interaction|Yes|no|No|
 
 JUSTIFICATION
 The user inserts the token and the IR sensors sense the token,then the token is collected in the collection box.
@@ -83,22 +83,28 @@ The user inserts the token and the IR sensors sense the token,then the token is 
 
 STORAGE
 
-|Interaction|Input|Display|
-|------|--------|-------|
-|Energy interaction|Yes|Yes|
-|Data interaction|Yes|no|
-|Material interaction|no|Yes|
+|Interaction|Input|Dispense|Display|
+|------|--------|-------|----|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|Yes|No|No|
+|Material interaction|No|Yes|Yes|
 
 JUSTIFICATION
 Two storage stores the spices and the corn.The corn and spices are passed through servo motors.Then the mixture mix the spices and corn and then send to dispense stage. 
 
+DISPENSE
+|Interaction|Input|Storage|Display|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|No|No|Yes|
+|Material interaction|No|Yes|No|
+
 DISPLAY
 
-|Interaction|Input|Storage|
-|------|-------|-------|
-|Energy interaction|Yes|no|
-|Data interaction|Yes|no|
-|Material interaction|Yes|Yes|
+|Interaction|Input|Storage|Dispense|
+|------|-------|-------|---|
+|Energy interaction|Yes|no|Yes|
+|Data interaction|Yes|no|Yes|
+|Material interaction|Yes|Yes|No|
 
 JUSTIFICATION
 Display of the product code and the end of task in LCD screen by the program given in the arduino. 
