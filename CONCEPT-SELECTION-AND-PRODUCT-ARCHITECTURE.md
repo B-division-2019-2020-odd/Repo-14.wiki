@@ -77,6 +77,7 @@ INPUT
 |Data interaction|Yes|no|
 |Material Interaction|Yes|no|
 JUSTIFICATION
+The user inserts the token and the IR sensors sense the token,then the token is collected in the collection box.
 
 
 STORAGE
@@ -86,6 +87,8 @@ STORAGE
 |Energy interaction|Yes|Yes|
 |Data interaction|Yes|no|
 |Material interaction|no|Yes|
+JUSTIFICATION
+Two storage stores the spices and the corn.The corn and spices are passed through servo motors.Then the mixture mix the spices and corn and then send to dispense stage. 
 
 DISPLAY
 
@@ -95,4 +98,5 @@ DISPLAY
 |Data interaction|Yes|no|
 |Material interaction|Yes|Yes|
 
+Display of the product code and the end of task in LCD screen by the program given in the arduino. 
 
