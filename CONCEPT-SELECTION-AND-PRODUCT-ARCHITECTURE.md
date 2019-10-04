@@ -23,7 +23,7 @@
      
 # The best concept selected is: DESIGN-1
 
-## JUSTIFICATION
+### JUSTIFICATION
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
 ||Safety| +2  |    Due to small size and use of standard parts it is more safer   |
