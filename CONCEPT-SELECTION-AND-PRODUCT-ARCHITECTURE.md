@@ -66,6 +66,8 @@
 |*Display the end of task|
 |4.DISPENSE|
 |*Dispense the item|
+
+
 ## COMPONENTS HIERARCHY 
 ![Screenshot (35)](https://user-images.githubusercontent.com/54584413/66191482-0be79300-e6ac-11e9-987c-3a1043b27aad.png)
 ## SYSTEM INTERACTION 
