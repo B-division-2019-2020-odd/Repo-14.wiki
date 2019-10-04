@@ -73,4 +73,22 @@ Input
 
 |Interaction|Storage|Display|
 |--------|-----|-------|
-|
+|Energy|Yes|Yes|
+|Data interaction|Yes|no|
+|Material Interaction|Yes|no|
+
+STORAGE
+
+|Interaction|Input|Display|
+|------|--------|-------|
+|Energy interaction|Yes|Yes|
+|Data interaction|Yes|no|
+|Material interaction|no|Yes|
+
+Display
+
+|Interaction|Input|Storage|
+|------|-------|-------|
+|Energy interaction|Yes|no|
+|Data interaction|Yes|no|
+|Material interaction|Yes|Yes|
