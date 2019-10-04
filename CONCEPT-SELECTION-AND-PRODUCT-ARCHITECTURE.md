@@ -31,10 +31,10 @@
 ||Easy to use| +1   |   Due to small size and light in weight it is easy to use  |
 ||Mode of operation| -1   |    |
 ||**Use of standard parts**| +2   |    |  
-||Safety|   |   |
-||Portability|   |    |
-|2|Cost|   |     |
-||Easy to use|     |     |
+||Safety|   |  In this design standard parts are not used so it is not safer |
+||Portability|   |  As compared to other design it is not light in weight   |
+|2|Cost|   | As compared to other design it  is costly    |
+||Easy to use|     |   Due to large size   |
 ||Mode of operation|    |     |
 ||**Use of standard parts**|   |    |   
 ||Safety|    |      |
