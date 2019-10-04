@@ -51,5 +51,5 @@
 ||Mode of operation|   |    |
 ||**use of standard parts**|
 # The selected concept design type is:-
-Design 1
-![design 1](![design 1](![WhatsApp Image 2019-10-04 at 12 41 03 PM (1)](https://user-images.githubusercontent.com/54584413/66188339-b65bb800-e6a4-11e9-9b65-2b3d6c1183c3.jpeg)))
+### Design 1
+(https://user-images.githubusercontent.com/54584413/66188339-b65bb800-e6a4-11e9-9b65-2b3d6c1183c3.jpeg)))
