@@ -26,15 +26,15 @@
 |Design idea no|Objective|Score given|Justification|
 |------|-------|------|------|
 ||Safety| +2  |    Due to small size and use of standard parts it is more safer   |
-||Portability| +1  |  As compared to other design it is more light weight   |
+||Portability| +1  |  As compared to other design it is  light in weight   |
 |1|Cost|  +1 |  The materials used are cheaper than other designs   |
 ||Easy to use| +1   |   Due to small size and light in weight it is easy to use  |
 ||Mode of operation| -1   |    |
 ||**Use of standard parts**| +2   |    |  
-||Safety|   |   |
-||Portability|   |    |
-|2|Cost|   |     |
-||Easy to use|     |     |
+||Safety|   |  In this design standard parts are not used so it is not safer |
+||Portability|   |  It is heavier compared to other design  |
+|2|Cost|   |  It is not cheaper compared to design 1    |
+||Easy to use|     |   Due to large size it is not easy to use |
 ||Mode of operation|    |     |
 ||**Use of standard parts**|   |    |   
 ||Safety|    |      |
