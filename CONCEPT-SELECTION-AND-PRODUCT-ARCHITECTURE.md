@@ -77,8 +77,8 @@ INPUT
 |Interaction|Storage|Dispense|Display|
 |--------|-----|-------|----|
 |Energy interaction|Yes|Yes|Yes|
-|Data interaction|Yes|no|No|
-|Material Interaction|Yes|no|No|
+|Data interaction|Yes|No|No|
+|Material Interaction|No|No|No|
 
 JUSTIFICATION
 The user inserts the token and the IR sensors sense the token,then the token is collected in the collection box.
