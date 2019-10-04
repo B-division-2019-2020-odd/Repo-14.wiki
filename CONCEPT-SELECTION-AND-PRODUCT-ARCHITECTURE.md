@@ -83,9 +83,13 @@ INPUT
 JUSTIFICATION
 
 *In the vending machine the interaction between the storage and the input given is it check the availability of corn in the storage.
+
 *Power is necessary to dispense the item and display in the LCD screen.
+
 *Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors.
+
 *Data input is given to display the end task and product code.
+
 *The token inserted is collected in the collection box.  
 
 STORAGE
@@ -98,8 +102,11 @@ STORAGE
 
 JUSTIFICATION
 *In the vending machine the interaction between the storage and the input given is it check the availability of corn in the storage
+
 *IR sensors sense the availability of the corn in the storage and it is displayed in the LCD screen
+
 *The interaction between the storage and the dispense is trough the token,as the IR sensor sense the token and let it to go in if the corn is available in the storage
+
 *Trough the token the availability of the corn is displayed in LCD screen     
 
 DISPENSE
@@ -112,8 +119,11 @@ DISPENSE
 
 JUSTIFICATION
 *Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors
+
 *Power is required to to display the end task in the LCD screen
+
 *Data is given in the arduino to display the end task and product code
+
 *The interaction between the storage and the dispense is trough the token,as the IR sensor sense the token and let it to go in if the corn is available in the storage
 
 DISPLAY
@@ -126,6 +136,8 @@ DISPLAY
 
 JUSTIFICATION
 *Data input is given in the ardiuno the check the amount of corn left in the storage through IR sensors
+
 *Power is required to to display the end task in the LCD screen and data input is given to display the end task and product code
+
 *The interaction between the storage and the dispense is trough the token,as the IR sensor sense the token and let it to go in if the corn is available in the storage
 
