@@ -70,7 +70,7 @@
 ![Screenshot (41)](https://user-images.githubusercontent.com/54584413/66216703-8e3f7980-e6e3-11e9-8e78-912a4ff1967d.png)
 
 ## COMPONENTS HIERARCHY 
-
+![Screenshot (44)](https://user-images.githubusercontent.com/54584413/66225995-6eb24c00-e6f7-11e9-86b2-e73d68571045.png)
 ## SYSTEM INTERACTION 
 INPUT
 
