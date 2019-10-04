@@ -53,16 +53,18 @@
 # The selected concept design type is:-
 ### Design 1
 ![Design1](https://user-images.githubusercontent.com/54584413/66188339-b65bb800-e6a4-11e9-9b65-2b3d6c1183c3.jpeg)
-## LIST OF SUB-SYSTEMS
-1.INPUT
-*INSERTING THE PRODUCT CODE
-2.TRANSACTION 
-*Accept the token
-*Verify the token
-3.DISPLAY
-*Display the product code
-*Display the end of task
-4.DISPENSE
-*Dispense the item
+
+| LIST OF SUB-SYSTEMS|
+|------|
+|1.INPUT|
+|*INSERTING THE PRODUCT CODE|
+|2.TRANSACTION| 
+|*Accept the token|
+|*Verify the token|
+|3.DISPLAY|
+|*Display the product code|
+|*Display the end of task|
+|4.DISPENSE|
+|*Dispense the item|
 ## COMPONENTS HIERARCHY 
 ![Screenshot (35)](https://user-images.githubusercontent.com/54584413/66191482-0be79300-e6ac-11e9-987c-3a1043b27aad.png)
