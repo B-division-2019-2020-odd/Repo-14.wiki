@@ -81,8 +81,8 @@ INPUT
 |Material Interaction|No|No|No|
 
 JUSTIFICATION
-The user inserts the token and the IR sensors sense the token,then the token is collected in the collection box.
 
+In the vending machine 
 
 STORAGE
 
