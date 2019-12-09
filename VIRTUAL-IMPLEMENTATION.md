@@ -21,3 +21,10 @@
 ![Screenshot (25)](https://user-images.githubusercontent.com/54584413/70414598-97045100-1a80-11ea-8681-d1d2b3a207c1.png)
 ### >FLOW CHART:
 ![WhatsApp Image 2019-12-09 at 11 31 01 AM](https://user-images.githubusercontent.com/54584413/70411239-a501a400-1a77-11ea-8499-6b5d70ac99b3.jpeg)
+# ENTIRE SYSTEM:-
+### >CIRCUIT DIAGRAM:
+
+### >3D MODEL:
+
+### >FLOW CHART:
+
