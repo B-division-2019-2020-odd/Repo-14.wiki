@@ -1,6 +1,6 @@
-Sprint 2 Building phase
-Subsystem Name:
-INPUT
+Sprint 2 
+Subsystem Name: STORAGE
+USER INPUT:
 
 Fabrication Plan:
 Aluminium C-Channel for the path of token.
