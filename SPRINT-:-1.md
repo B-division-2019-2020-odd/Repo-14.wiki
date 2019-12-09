@@ -24,20 +24,35 @@ void setup() {
 void loop() {
   
   lcd.print("INSERT TOKEN");
+
   delay(500);
+
   lcd.clear();
+
   delay(5000);
+
    lcd.print("DISPENSING");
+
   delay(500);
+
   lcd.clear();
+
   delay(500);
+
    lcd.print("ITEM DELIVERED ");
+
   delay(500);
+
   lcd.clear();
+
   delay(2000);
+
    lcd.print("THANK YOU HAVE A NICE DAY");
+
   delay(500);
+
   lcd.clear();
+
   delay(20000);
   
 }
