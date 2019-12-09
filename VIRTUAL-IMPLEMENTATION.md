@@ -8,6 +8,8 @@
 ![WhatsApp Image 2019-12-09 at 11 05 42 AM (2)](https://user-images.githubusercontent.com/54584413/70410456-21df4e80-1a75-11ea-9908-91ca8ea29d1e.jpeg)
 ## 2)STORAGE:
 ### >3D MODEL:
+### >FLOW CHART:
+![Screenshot (13)](https://user-images.githubusercontent.com/54584413/70411937-83a1b780-1a79-11ea-8825-75123a9a6ce6.png)
 ## 3)MEASUREMENT:
 ### >CIRCUIT DIAGRAM:
 ![WhatsApp Image 2019-12-09 at 11 10 01 AM](https://user-images.githubusercontent.com/54584413/70410654-cd889e80-1a75-11ea-8a74-77f39ef6459d.jpeg)
