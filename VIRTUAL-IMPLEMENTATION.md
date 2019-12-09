@@ -30,4 +30,5 @@
 ![Screenshot (28)](https://user-images.githubusercontent.com/54584413/70415813-84d7e200-1a83-11ea-9bd0-f59883c5b166.png)
 
 ### >FLOW CHART:
+![Screenshot (30)](https://user-images.githubusercontent.com/54584413/70416013-0af42880-1a84-11ea-953c-e58115970ed9.png)
 
