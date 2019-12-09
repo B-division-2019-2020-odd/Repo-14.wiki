@@ -12,7 +12,7 @@ When the token inserted passes through the channel provided the IR Sensor senses
 
 
 Image
-![d](![Screenshot (32)](https://user-images.githubusercontent.com/54584413/70421305-932bfb00-1a8f-11ea-8ff3-8bb3864048c6.png))
+![Screenshot (32)](https://user-images.githubusercontent.com/54584413/70421305-932bfb00-1a8f-11ea-8ff3-8bb3864048c6.png)
 
 
 Functionality Test Report:
