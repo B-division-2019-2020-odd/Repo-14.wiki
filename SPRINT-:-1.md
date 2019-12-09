@@ -58,6 +58,7 @@ void loop() {
 }
 
 Sub system Photo -
+![WhatsApp Image 2019-12-09 at 11 51 14 AM (1)](https://user-images.githubusercontent.com/54584413/70413655-e6954d80-1a7d-11ea-84ed-1cdd71ca5ff4.jpeg)
 
 
 Functionality Test Plan
