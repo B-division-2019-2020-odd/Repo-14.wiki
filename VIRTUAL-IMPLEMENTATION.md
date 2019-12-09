@@ -11,6 +11,7 @@
 ### >3D MODEL:
 ## 3)MEASUREMENT:
 ### >CIRCUIT DIAGRAM:
+![WhatsApp Image 2019-12-09 at 11 10 01 AM](https://user-images.githubusercontent.com/54584413/70410654-cd889e80-1a75-11ea-8a74-77f39ef6459d.jpeg)
 ### >3D MODEL:
 ## 4)DISPENSE:
 ### >CIRCUIT DIAGRAM:
