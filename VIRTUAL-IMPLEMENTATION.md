@@ -8,6 +8,7 @@
 ![WhatsApp Image 2019-12-09 at 11 05 42 AM (2)](https://user-images.githubusercontent.com/54584413/70410456-21df4e80-1a75-11ea-9908-91ca8ea29d1e.jpeg)
 ## 2)STORAGE:
 ### >3D MODEL:
+![Screenshot (23)](https://user-images.githubusercontent.com/54584413/70414444-1cd3cc80-1a80-11ea-86ed-3469c3aafd85.png)
 ### >FLOW CHART:
 ![Screenshot (13)](https://user-images.githubusercontent.com/54584413/70411937-83a1b780-1a79-11ea-8825-75123a9a6ce6.png)
 ## 3)MEASUREMENT:
