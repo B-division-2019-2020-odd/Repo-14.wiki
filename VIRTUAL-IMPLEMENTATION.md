@@ -16,3 +16,4 @@
 ![WhatsApp Image 2019-12-09 at 11 09 42 AM](https://user-images.githubusercontent.com/54584413/70410758-27896400-1a76-11ea-8a03-8d0943ad04e3.jpeg)
 ### >3D MODEL:
 ### >FLOW CHART:
+![WhatsApp Image 2019-12-09 at 11 31 01 AM](https://user-images.githubusercontent.com/54584413/70411239-a501a400-1a77-11ea-8499-6b5d70ac99b3.jpeg)
