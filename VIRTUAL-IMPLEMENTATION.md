@@ -2,6 +2,7 @@
 ## 1)DISPLAY:
 ### >CIRCUIT DIAGRAM:
 ### >3D MODEL:
+![WhatsApp Image 2019-12-09 at 11 05 42 AM](https://user-images.githubusercontent.com/54584413/70410335-b4cbb900-1a74-11ea-96f6-e0ab1707f503.jpeg)
 ### >FLOW CHART:
 ## 2)STORAGE:
 ### >CIRCUIT DIAGRAM:
