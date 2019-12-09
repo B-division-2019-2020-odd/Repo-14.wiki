@@ -23,6 +23,7 @@
 ![WhatsApp Image 2019-12-09 at 11 31 01 AM](https://user-images.githubusercontent.com/54584413/70411239-a501a400-1a77-11ea-8499-6b5d70ac99b3.jpeg)
 # ENTIRE SYSTEM:-
 ### >CIRCUIT DIAGRAM:
+![Screenshot (26)](https://user-images.githubusercontent.com/54584413/70415625-0f6c1180-1a83-11ea-95da-98907746f72a.png)
 
 
 ### >3D MODEL:
