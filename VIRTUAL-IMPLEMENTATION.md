@@ -4,6 +4,7 @@
 ### >3D MODEL:
 ![WhatsApp Image 2019-12-09 at 11 05 42 AM](https://user-images.githubusercontent.com/54584413/70410335-b4cbb900-1a74-11ea-96f6-e0ab1707f503.jpeg)
 ### >FLOW CHART:
+![WhatsApp Image 2019-12-09 at 11 05 42 AM (2)](https://user-images.githubusercontent.com/54584413/70410456-21df4e80-1a75-11ea-9908-91ca8ea29d1e.jpeg)
 ## 2)STORAGE:
 ### >CIRCUIT DIAGRAM:
 ### >3D MODEL:
