@@ -1,6 +1,6 @@
 # SUBSYSTEMS OF POPCORN VENDING MACHINE:-
 ## 1)DISPLAY:
-### >CIRCUIT DIAGRAM:
+### >CIRCUIT DIAGRAM:-
 ![WhatsApp Image 2019-12-09 at 11 09 53 AM](https://user-images.githubusercontent.com/54584413/70410585-91edd480-1a75-11ea-9850-d56a1177b34f.jpeg)
 ### >3D MODEL:
 ![WhatsApp Image 2019-12-09 at 11 05 42 AM](https://user-images.githubusercontent.com/54584413/70410335-b4cbb900-1a74-11ea-96f6-e0ab1707f503.jpeg)
